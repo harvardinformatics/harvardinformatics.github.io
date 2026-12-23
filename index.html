@@ -180,6 +180,10 @@ html, body {
 .home-top > .container {
     flex: 1;
     display: flex;
+    flex-direction: column;
+}
+.home-top > .container > div {
+    width: 100%;
 }
 .home-top .row {
     flex: 1;
@@ -528,12 +532,22 @@ article:nth-child(odd) {
 			</div>
 		</header>
 
-	<div class="home-top" style="background-color: #3e7dab;">
+	<div class="home-top" style="background-color: #3e7dab; padding-top: 50px;">
 		<div class="container">
-			<div class="row">
-				<div style="color: white; font-size: 20px; text-align: center; padding: 100px;">
-                    Due to increased threat of cyber attacks and minimal staffing, some older services will be down over the break including RC Portal, Spinal, and services
-                    on ifx.rc including the RC account request approval tool.
+			<div style="width: 100%;">
+				<div style="color: white; font-size: 20px; text-align: center; padding-left: 10%; padding-right: 100px; width: 100%;">
+                    Due to increased threat of cyber attacks and minimal holiday staffing, some older services will be down over the break
+                    (from 12/24 through 1/4) including:
+                </div>
+            </div>
+            <div style="color: white; font-size: 20px; padding-left:20%; padding-right: 100px;">
+                <div>
+                    <ul>
+                        <li>Mass spectrometry facility software (smms.rc, msprl.rc)</li>
+                        <li>Spinal</li>
+                        <li>RC Portal</li>
+                        <li>ifx.rc services including the RC account request approval tool.</li>
+                    </ul>
 				</div>
 			</div>
 		</div>
